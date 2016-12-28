@@ -44,11 +44,8 @@
 
 ```Щоб у нього``` замість ```Щоби в нього```
 
-#### ```і```/```й```/```та```
 ![ійта](https://ukr-mova.in.ua/assets/uploads/images/Mova_149.png)
-#### ```з```/```із```
 ![ійта](https://ukr-mova.in.ua/assets/uploads/images/Mova_290.png)
-#### ```зі```/```зо```
 ![ійта](https://ukr-mova.in.ua/assets/uploads/images/Mova_291.png)
 
 ### Ціль підкреслень типу __ <a name="underscores"></a>
